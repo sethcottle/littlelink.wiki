@@ -4,7 +4,7 @@ We try to keep our `index.html` and `brands.css` well documented, but we'll give
 
 ## Overview
 
-Let's take a look in the following file: `littlelink/css/brands.css`
+Let's take a look at the following file: `littlelink/css/brands.css`
 
 This is where you can add new CSS styling for a button you wish to add. We've made this super simple, to where you only have to touch a few things. Here's a look at one one of the brand CSS blocks looks like:
 
