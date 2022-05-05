@@ -1,6 +1,6 @@
 ## Adding custom buttons to your own fork
 
-We try to keep our `index.html` and `brands.css` well documented, but we'll give you the lowdown right here too!
+We try to keep our `index.html` and `brands.css` well documented, but we'll give you the lowdown right here too! I also have two semi-short tutorials on YouTube you can watch to get started with LittleLink. [Part 1: Deploying LittleLink with Vercel](https://www.youtube.com/watch?v=mzI770VPIDw) and [Part 2: Making LittleLink Yours](https://www.youtube.com/watch?v=Vee1TSNS1og).
 
 ## Overview
 
