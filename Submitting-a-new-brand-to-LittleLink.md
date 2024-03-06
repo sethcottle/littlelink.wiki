@@ -1,4 +1,4 @@
-🆕 If you're submitting a new brand that is relatively niche, consider contributing it to [LittleLink Extended](https://GitHub.com/sethcottle/littlelink-extended) instead.
+🆕 If you're submitting a new brand that is relatively niche or regionally popular, consider contributing it to [LittleLink Extended](https://GitHub.com/sethcottle/littlelink-extended) instead.
 
 When submitting a new brand to LittleLink, you should think of it's scale regionally and globally. One of the main goals for LittleLink is to keep our defaults to globally and regionally popular services that are pretty traffic heavy and would be a value add for the **majority** of those using LittleLink instead of a handful. 
 
