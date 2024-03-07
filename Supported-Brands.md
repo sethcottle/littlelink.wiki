@@ -1,6 +1,8 @@
 # Introduction
 
-This is a list of all the brands that live in the main repo. I'll try to keep this updated as new PRs are approved, and eventually add in the brands from LittleLink-Extended.
+This is a list of all the brands that live in the main repo. I'll try to keep this updated as new PRs are approved, and eventually add in the brands from LittleLink-Extended. 
+
+It's important to note that even though LittleLink strives to make accessibility a priority, that doesn't mean each brand that has been added to LittleLink is the hallmark of accessibility. In the event a brand has a public and published brand guidelines document, new additions follow it, even if it means impacting accessibility. In the absence of specific brand guidelines, the button's style is crafted to be consistent with the brand's public image on their website or social media platforms—adaptations retain the original essence of the brand.
 
 ## Accessibility Through Color 
 
@@ -11,7 +13,7 @@ From WebAIM on what determines a pass/fail for WCAG AA and AAA.
 
 > Large text is defined as 14 point (typically 18.66px) and bold or larger, or 18 point (typically 24px) or larger.
 
-## Brand Table
+## Brand Table (out of date)
 
 | Brand              | Text Color | Button Color | Contrast Ratio | Normal Text | -        | Large Text | -        |
 |--------------------|------------|--------------|----------------|-------------|----------|------------|----------|
