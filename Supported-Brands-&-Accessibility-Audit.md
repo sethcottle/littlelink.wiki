@@ -1,5 +1,3 @@
-# LittleLink Brand Accessibility Audit
-
 ## Introduction
 
 This is a list of all the brands that live in [LittleLink](https://github.com/sethcottle/littlelink) and [LittleLink Extended](https://github.com/sethcottle/littlelink-extended). I'll _try_ to keep this updated as new PRs are approved.
